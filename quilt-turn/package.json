@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-quilt-turn",
+  "version": "0.1.0",
+  "description": "Rotate six decorative quilt tiles one quarter turn at a time; compare their orientations with target.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "quilt-turn.css",
+    "quilt-turn.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "quilt-turn"
+  }
+}
