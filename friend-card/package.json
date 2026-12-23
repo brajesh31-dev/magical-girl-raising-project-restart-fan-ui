@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-friend-card",
+  "version": "0.1.0",
+  "description": "Compose a fictional friendship card with a live decorated preview and downloadable plain text.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "friend-card.css",
+    "friend-card.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "friend-card"
+  }
+}
