@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-scrapbook-order",
+  "version": "0.1.0",
+  "description": "Reorder fictional scrapbook pages using move-up and move-down controls; undo the last change.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "scrapbook-order.css",
+    "scrapbook-order.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "scrapbook-order"
+  }
+}
