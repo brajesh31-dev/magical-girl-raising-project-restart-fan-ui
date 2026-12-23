@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-symbol-match",
+  "version": "0.1.0",
+  "description": "Reveal two cards to match four decorative symbol pairs; unmatched cards can be hidden again.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "symbol-match.css",
+    "symbol-match.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "symbol-match"
+  }
+}
