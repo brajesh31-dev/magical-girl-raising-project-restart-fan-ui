@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-lantern-string",
+  "version": "0.1.0",
+  "description": "Arrange a string of colored lanterns with adjustable glow and a live patterned preview.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "lantern-string.css",
+    "lantern-string.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "lantern-string"
+  }
+}
