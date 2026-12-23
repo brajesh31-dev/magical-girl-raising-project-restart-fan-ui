@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-charm-tray",
+  "version": "0.1.0",
+  "description": "Allocate decorative charms to a tray with a capacity of eight, adjusting quantities and tracking remaining space.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "charm-tray.css",
+    "charm-tray.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "charm-tray"
+  }
+}
