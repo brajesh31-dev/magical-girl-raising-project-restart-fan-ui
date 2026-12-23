@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-bead-length",
+  "version": "0.1.0",
+  "description": "Calculate decorative virtual bead-string length from the chosen quantity and spacing; preview bead array.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "bead-length.css",
+    "bead-length.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "bead-length"
+  }
+}
