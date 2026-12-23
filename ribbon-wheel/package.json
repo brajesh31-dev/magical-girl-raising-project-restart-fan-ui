@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-ribbon-wheel",
+  "version": "0.1.0",
+  "description": "Adjust three ribbon proportions to create a live circular palette, normalized to 100 percent.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "ribbon-wheel.css",
+    "ribbon-wheel.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "ribbon-wheel"
+  }
+}
