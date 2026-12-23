@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-label-maker",
+  "version": "0.1.0",
+  "description": "Create a decorative label with live text, color and style choices; download it as a text record.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "label-maker.css",
+    "label-maker.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "label-maker"
+  }
+}
