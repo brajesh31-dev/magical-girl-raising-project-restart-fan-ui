@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-constellation-lines",
+  "version": "0.1.0",
+  "description": "Connect numbered decorative stars in any order, track unique edges and undo the last connection.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "constellation-lines.css",
+    "constellation-lines.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "constellation-lines"
+  }
+}
