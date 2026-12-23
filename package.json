@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/magical-girl-raising-project-restart-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional pastel craft storybook components inspired by Magical Girl Raising Project Restart, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "sticker-roster",
+    "charm-tray",
+    "ribbon-wheel",
+    "flower-workshops",
+    "mosaic-painter",
+    "supply-split",
+    "label-maker",
+    "picnic-layout",
+    "bloom-calendar",
+    "star-mobile",
+    "paper-fold",
+    "cross-stitch",
+    "card-catalog",
+    "lantern-string",
+    "friend-card",
+    "seat-plan",
+    "bead-length",
+    "scrapbook-order",
+    "rosette-studio",
+    "event-overlap",
+    "symbol-match",
+    "garden-path",
+    "quilt-turn",
+    "constellation-lines",
+    "garden-checklist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "craft-storybook",
+    "craft-tools",
+    "decorative-puzzles",
+    "accessibility"
+  ]
+}
