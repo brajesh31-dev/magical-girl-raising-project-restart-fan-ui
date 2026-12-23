@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-garden-checklist",
+  "version": "0.1.0",
+  "description": "Add, complete and remove fictional garden decoration tasks with a live progress meter.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "garden-checklist.css",
+    "garden-checklist.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "garden-checklist"
+  }
+}
