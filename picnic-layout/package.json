@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-picnic-layout",
+  "version": "0.1.0",
+  "description": "Place removable placemats in a 3 by 3 picnic layout, with a live capacity count.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "picnic-layout.css",
+    "picnic-layout.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "picnic-layout"
+  }
+}
