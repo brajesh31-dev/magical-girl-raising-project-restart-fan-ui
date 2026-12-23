@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-paper-fold",
+  "version": "0.1.0",
+  "description": "Preview a symmetric paper motif generated from adjustable fold count and opening angle.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "paper-fold.css",
+    "paper-fold.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "paper-fold"
+  }
+}
