@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-cross-stitch",
+  "version": "0.1.0",
+  "description": "Draw a fictional six-by-six embroidery chart with mirrored cells and undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "cross-stitch.css",
+    "cross-stitch.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "cross-stitch"
+  }
+}
