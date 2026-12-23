@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-card-catalog",
+  "version": "0.1.0",
+  "description": "Filter and sort a fictional illustrated collection by charm category and title.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "card-catalog.css",
+    "card-catalog.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "card-catalog"
+  }
+}
