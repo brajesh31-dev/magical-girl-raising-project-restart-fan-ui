@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-star-mobile",
+  "version": "0.1.0",
+  "description": "Adjust decorative star positions and rotation using a live SVG mobile.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "star-mobile.css",
+    "star-mobile.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "star-mobile"
+  }
+}
