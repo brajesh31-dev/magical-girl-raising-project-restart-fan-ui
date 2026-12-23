@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-garden-path",
+  "version": "0.1.0",
+  "description": "Trace a path through a whimsical grid using arrow buttons, with blocked flower beds and step count.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "garden-path.css",
+    "garden-path.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "garden-path"
+  }
+}
