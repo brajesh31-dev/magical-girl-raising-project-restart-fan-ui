@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-event-overlap",
+  "version": "0.1.0",
+  "description": "Compare two fictional events on a timeline, compute overlapping minutes from editable start and duration.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "event-overlap.css",
+    "event-overlap.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "event-overlap"
+  }
+}
