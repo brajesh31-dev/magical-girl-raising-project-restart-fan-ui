@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-mosaic-painter",
+  "version": "0.1.0",
+  "description": "Paint individual mosaic squares using three candy colors, undo individual strokes or clear.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "mosaic-painter.css",
+    "mosaic-painter.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "mosaic-painter"
+  }
+}
