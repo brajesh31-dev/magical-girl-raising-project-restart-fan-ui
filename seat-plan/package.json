@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-seat-plan",
+  "version": "0.1.0",
+  "description": "Assign four fictional guests to unique numbered craft tables and release a seat.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "seat-plan.css",
+    "seat-plan.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "seat-plan"
+  }
+}
