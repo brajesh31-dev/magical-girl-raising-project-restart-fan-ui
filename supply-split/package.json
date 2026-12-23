@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-supply-split",
+  "version": "0.1.0",
+  "description": "Divide a fictional craft-supply total evenly among teams and display leftovers.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "supply-split.css",
+    "supply-split.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "supply-split"
+  }
+}
