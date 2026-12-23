@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-sticker-roster",
+  "version": "0.1.0",
+  "description": "Swap four illustrated character stickers between festival helper slots; undo swaps with keyboard-friendly buttons.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "sticker-roster.css",
+    "sticker-roster.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "sticker-roster"
+  }
+}
