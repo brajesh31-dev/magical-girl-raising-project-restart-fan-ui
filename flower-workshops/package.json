@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/restart-flower-workshops",
+  "version": "0.1.0",
+  "description": "Schedule fictional workshops into three spaces; reject overlapping reservations in the same room.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "flower-workshops.css",
+    "flower-workshops.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui.git",
+    "directory": "flower-workshops"
+  }
+}
