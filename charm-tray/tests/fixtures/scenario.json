@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "component": "charm-tray",
+  "scenario": "Eight fixed slots show chosen decorative symbols in selection order; Add appends and disables at eight, Remove pops and disables empty, reset clears. Duplicate charms allowed, no monetary purchase, jewelry manufacture or item production.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#total",
+      "expected": "0/8 charms"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "1/8 charms"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#charm",
+        "value": "Moon"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "1/8 charms"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "2/8 charms"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#remove"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "1/8 charms"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "0/8 charms"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
