@@ -1,7 +1,7 @@
 
 # Changelog
 
-## Unreleased – strict v0.1.0 preparation and source governance
+## v0.1.0 – strict v0.1.0 preparation and source governance
 
 - Preserve all 25 original native components, five original gallery groups and 26 existing WebP illustrations.
 - Add source-derived worked native recipes, illustrated catalog, Mermaid architecture diagram and detailed security/privacy/rights/support/installation/testing/release/accessibility guides.
@@ -11,3 +11,5 @@
 - Separate original source browser, illustrated local archive, strict archive, actual installed browser, Pages/security and verified publication evidence. No actual export, real communications or audio produced. Public npm staging deferred.
 
 No new release or registry availability asserted.
+
+- 25 public GitHub package versions and named prereleases verified with 75 exact attachments. 50 public npm scope archives prepared offline, not submitted. See [verified inventory](docs/STAGING-INVENTORY.md).
