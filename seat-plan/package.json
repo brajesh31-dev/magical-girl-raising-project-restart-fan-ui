@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/restart-seat-plan",
   "version": "0.1.0",
+  "private": true,
   "description": "Assign four fictional guests to unique numbered craft tables and release a seat.",
   "license": "MIT",
   "files": [
