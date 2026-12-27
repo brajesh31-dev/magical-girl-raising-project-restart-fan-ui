@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/restart-mosaic-painter",
   "version": "0.1.0",
+  "private": true,
   "description": "Paint individual mosaic squares using three candy colors, undo individual strokes or clear.",
   "license": "MIT",
   "files": [
