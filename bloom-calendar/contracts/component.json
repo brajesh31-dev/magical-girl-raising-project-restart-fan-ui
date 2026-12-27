@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "bloom-calendar",
+  "baselineCommit": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "source": {
+    "entry": "index.html",
+    "script": "bloom-calendar.js",
+    "style": "bloom-calendar.css",
+    "art": "assets/bloom-calendar.webp",
+    "sha256": {
+      "index.html": "38bf5d6c85988b918f592e376c79d83684708302f529878c1e68ca372e248e76",
+      "bloom-calendar.js": "62dfd94461114b786f4e6ca83ebc48fa3a4dfe6148eed1e201f8629fdde899e2",
+      "bloom-calendar.css": "98fc90fad573b91de1e29372bc2589500bf81b4fa60f062da67052c6e9249a2f",
+      "assets/bloom-calendar.webp": "613fc9d2fed4398ef6125f2412da81f86eb5c7304a3f9d84a5da4a4ee51b8c17"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/restart-bloom-calendar",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#flower",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "flower"
+      }
+    },
+    {
+      "selector": "#week",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "week",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#week",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "week",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Seven fixed weekday slots empty. Click empty assigns chosen flower, click occupied clears (not immediate replacement), changing flower only affects future empty slot clicks. Clear week resets. Text count nonempty days. No actual calendar, plant prediction or scheduling."
+}
