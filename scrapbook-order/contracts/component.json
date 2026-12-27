@@ -1,0 +1,45 @@
+{
+  "component": "scrapbook-order",
+  "baseline": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "package": "@brajesh31-dev/restart-scrapbook-order",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "pages": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "undo": "click: previous page array",
+    "reset": "click: fixed original order/history"
+  },
+  "runtime": "scrapbook-order.js",
+  "illustration": "assets/scrapbook-order.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
