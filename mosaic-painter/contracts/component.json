@@ -1,0 +1,64 @@
+{
+  "component": "mosaic-painter",
+  "baseline": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "package": "@brajesh31-dev/restart-mosaic-painter",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "paint": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#dc87b7",
+          "label": "Rose"
+        },
+        {
+          "value": "#a799e2",
+          "label": "Lavender"
+        },
+        {
+          "value": "#79cabb",
+          "label": "Mint"
+        }
+      ]
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "clear": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "mosaic": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "paint": "read selected decorative paint on tile click",
+    "undo": "click: previous array",
+    "clear": "click: snapshot then white all"
+  },
+  "runtime": "mosaic-painter.js",
+  "illustration": "assets/mosaic-painter.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
