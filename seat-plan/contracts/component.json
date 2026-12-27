@@ -1,0 +1,41 @@
+{
+  "component": "seat-plan",
+  "baseline": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "package": "@brajesh31-dev/restart-seat-plan",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "guest": {
+      "tag": "select",
+      "attributes": {},
+      "sourceOptionsPolicy": "Four original source-only presets omitted; independently authorized host supplies unique nonempty neutral values."
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "seats": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "guest": "read neutral host-owned value on empty seat activation"
+  },
+  "runtime": "seat-plan.js",
+  "illustration": "assets/seat-plan.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
