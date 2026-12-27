@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "component": "garden-path",
+  "scenario": "Abstract 4×4 puzzle starts fixed position, native direction buttons move one cell if in bounds and not a blocked decorative cell. Only accepted moves increment steps; reached goal changes summary but movement still allowed. Reset returns starting position/counter. No actual navigation, route or targeting advice.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#steps",
+      "expected": "0 steps"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#up"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#steps",
+          "expected": "0 steps"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#right"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#steps",
+          "expected": "1 steps"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#down"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#steps",
+          "expected": "1 steps"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#steps",
+          "expected": "0 steps"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
