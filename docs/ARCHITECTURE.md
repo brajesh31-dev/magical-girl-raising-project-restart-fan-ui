@@ -15,8 +15,8 @@ Art: Star Mobile SVG positions/rotation, Paper Fold radial decorative paths, Cro
 
 Puzzles: Mosaic Painter color snapshots, Symbol Match fixed deck/reveal/matched states, Garden Path fixed paper 4×4 grid with blocked cells and discrete steps, Quilt Turn discrete quarters/goal comparisons, Constellation Lines deduplicated unordered pairs/pop Undo. These do not model real navigation, targeting, astronomy or safety.
 
-## Installed candidate boundary
+## Installed code-only boundary
 
-Proposed strict original-code v0.1.0 contains 24 eligible generic JS/CSS and umbrella; Sticker Roster entirely source-only due CSS artwork/named runtime. Friend Card/Seat Plan read host-provided inputs, named original HTML and source tests remain separate from candidate. No HTML/art, neutral replacements, examples/new types/media. Consumer provides compatible native markup with names/IDs/options/labels before script deferred execution, independent document and own cleared art. Existing type declaration concepts are source docs only, not runtime API.
+Verified GitHub strict original-code v0.1.0 contains 24 eligible generic JS/CSS and umbrella; Sticker Roster entirely source-only due CSS artwork/named runtime. Friend Card/Seat Plan read host-provided inputs, named original HTML and source tests remain separate from the code-only archive. No HTML/art, neutral replacements, examples/new types/media. Consumer provides compatible native markup with names/IDs/options/labels before script deferred execution, independent document and own cleared art. Existing type declaration concepts are source docs only, not runtime API.
 
 Source authorized markup/art can be separately used as fixture outside archive; actual installed native tests must load installed JS/CSS response path and match audited source bytes in single/umbrella modes. No source fallback. Keep local file output definition separate from actual export execution; no real communication, personal records or external actions. See [Installation](INSTALLATION.md), [Package inventory](PACKAGES.md), [Privacy](../PRIVACY.md).
