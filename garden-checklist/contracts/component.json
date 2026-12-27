@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "component": "garden-checklist",
+  "baselineCommit": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "source": {
+    "entry": "index.html",
+    "script": "garden-checklist.js",
+    "style": "garden-checklist.css",
+    "art": "assets/garden-checklist.webp",
+    "sha256": {
+      "index.html": "171f7692fb9b870ac5f5714546b504373dde37fe077b8b69c8e362357db27726",
+      "garden-checklist.js": "7c3f7b147ec904e7a25f72db3e88aec1c2877abddda3bc052e6067ce9c97c135",
+      "garden-checklist.css": "ecce995071140bf2ef7acd8a43a527c823af587d6f4d3736ce6549479a9c3225",
+      "assets/garden-checklist.webp": "9dd7cae71955c4711798f2e76038cc5a0d28bd722c77b05ccb399ab5e7ac07db"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/restart-garden-checklist",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#new",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "new",
+        "maxlength": "60"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    },
+    {
+      "selector": "#tasks",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tasks",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tasks",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tasks",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#progress",
+      "domType": "HTMLProgressElement",
+      "markupAttributes": {
+        "id": "progress",
+        "class": "meter",
+        "max": "1"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Starts one incomplete invented task. Add trims nonempty title, appends (duplicates allowed), clears field; generated checkbox toggles record. Remove completed filters entire array deleting done tasks; progress max max(1,count), summary complete/total. No account, calendar or actual work order."
+}
