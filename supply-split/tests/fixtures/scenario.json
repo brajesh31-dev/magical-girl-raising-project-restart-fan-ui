@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "component": "supply-split",
+  "scenario": "Source-specific Supply Split native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#share .card:first-child",
+      "expected": "Team 1: 5"
+    },
+    {
+      "kind": "text",
+      "selector": "#left",
+      "expected": "2 left over"
+    },
+    {
+      "kind": "count",
+      "selector": "#share .card",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "101"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#share .card:first-child",
+          "expected": "Team 1: 33"
+        },
+        {
+          "kind": "text",
+          "selector": "#left",
+          "expected": "1 left over"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "7.9"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#share .card:first-child",
+          "expected": "Team 1: 2"
+        },
+        {
+          "kind": "text",
+          "selector": "#left",
+          "expected": "1 left over"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#teams",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#share .card:first-child",
+          "expected": "Team 1: 3"
+        },
+        {
+          "kind": "count",
+          "selector": "#share .card",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#share .card:first-child",
+          "expected": "Team 1: 0"
+        },
+        {
+          "kind": "text",
+          "selector": "#left",
+          "expected": "0 left over"
+        }
+      ]
+    }
+  ]
+}
