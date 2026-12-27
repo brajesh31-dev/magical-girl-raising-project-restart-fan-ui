@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "component": "garden-path",
+  "baselineCommit": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "source": {
+    "entry": "index.html",
+    "script": "garden-path.js",
+    "style": "garden-path.css",
+    "art": "assets/garden-path.webp",
+    "sha256": {
+      "index.html": "2cb29421ceb716260828bda909eefd28f8320a7595b1616d13c98b6d2fbd4acf",
+      "garden-path.js": "73a02689b4f94ea0c6bc14cb1ffb2974c8abb233cbe8c2998a2a3e281d72604e",
+      "garden-path.css": "a9bea5cbc68c3952b4ef9ac1f589b017f9784a8b520b8d4d8c874647aa711c46",
+      "assets/garden-path.webp": "3429924578839737ade697394330e1de280a1be957b51475dcb9c78f7d86f719"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/restart-garden-path",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#up",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "up"
+      }
+    },
+    {
+      "selector": "#down",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "down"
+      }
+    },
+    {
+      "selector": "#left",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "left"
+      }
+    },
+    {
+      "selector": "#right",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "right"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#path",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "path",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#steps",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "steps",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Abstract 4×4 puzzle starts fixed position, native direction buttons move one cell if in bounds and not a blocked decorative cell. Only accepted moves increment steps; reached goal changes summary but movement still allowed. Reset returns starting position/counter. No actual navigation, route or targeting advice."
+}
