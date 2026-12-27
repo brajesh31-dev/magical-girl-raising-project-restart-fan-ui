@@ -1,0 +1,56 @@
+{
+  "component": "paper-fold",
+  "baseline": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "package": "@brajesh31-dev/restart-paper-fold",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "folds": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "3",
+        "max": "12",
+        "value": "6"
+      }
+    },
+    "angle": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "12",
+        "max": "55",
+        "value": "30"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "fold": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 240 240",
+        "aria-label": "Folded paper motif"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "folds": "input: decorative motif count",
+    "angle": "input: path spread parameter"
+  },
+  "runtime": "paper-fold.js",
+  "illustration": "assets/paper-fold.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
