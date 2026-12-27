@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "cross-stitch",
+  "scenario": "Thirty-six decorative cells, every click snapshots array and writes selected color; if Mirror enabled horizontal partner receives same color. Mirror only future clicks, repeated color still snapshots. Undo restores grid, no erase or export, no practical textile procedure.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 STITCHES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Stitch 1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 STITCHES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 STITCHES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#mirror",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 STITCHES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Stitch 1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 STITCHES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
