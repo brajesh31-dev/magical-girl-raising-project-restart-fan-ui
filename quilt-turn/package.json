@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/restart-quilt-turn",
   "version": "0.1.0",
+  "private": true,
   "description": "Rotate six decorative quilt tiles one quarter turn at a time; compare their orientations with target.",
   "license": "MIT",
   "files": [
