@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "component": "charm-tray",
+  "baselineCommit": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "source": {
+    "entry": "index.html",
+    "script": "charm-tray.js",
+    "style": "charm-tray.css",
+    "art": "assets/charm-tray.webp",
+    "sha256": {
+      "index.html": "3ef18fa02cf0a21967af08b9922f3d12c565ab09f3717e3d2572b49fed00378a",
+      "charm-tray.js": "78ad425c70caeb027d4e142e4477896a8b0c07c2b3182c0be102f8e6f4931791",
+      "charm-tray.css": "cefc661ddc54ee015cff15693c9fecc37cca0d1d4fa36a457434ba715552b701",
+      "assets/charm-tray.webp": "a14ab45a10c71ca1012cb859d090f24c67b8364f6fb820f6833b0ee9a554568e"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/restart-charm-tray",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#charm",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "charm"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#remove",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "remove"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tray",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tray",
+        "class": "tray"
+      }
+    },
+    {
+      "selector": "#total",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "total",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Eight fixed slots show chosen decorative symbols in selection order; Add appends and disables at eight, Remove pops and disables empty, reset clears. Duplicate charms allowed, no monetary purchase, jewelry manufacture or item production."
+}
