@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/restart-garden-checklist",
   "version": "0.1.0",
+  "private": true,
   "description": "Add, complete and remove fictional garden decoration tasks with a live progress meter.",
   "license": "MIT",
   "files": [
