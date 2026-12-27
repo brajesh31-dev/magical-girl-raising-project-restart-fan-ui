@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "friend-card",
+  "scenario": "Recipient/body/sender inputs mirrored literal into local Dear/With friendship strings and body, no validation on blank fields. Explicit Download card handler writes current composed text to friend-card.txt; not a real message, delivery or communication. Existing HTML has fictional names, generic JS reads values, no HTML in strict candidate. New fixture uses neutral sample names only; no download performed.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#message",
+      "expected": "Thank you for helping at the festival!"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#recipient",
+        "value": "Sample recipient"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#to",
+          "expected": "Dear Sample recipient,"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#body",
+        "value": "A sample paper note."
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#message",
+          "expected": "A sample paper note."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#sender",
+        "value": "Sample sender"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#from",
+          "expected": "With friendship, Sample sender"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
