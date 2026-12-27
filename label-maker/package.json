@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/restart-label-maker",
   "version": "0.1.0",
+  "private": true,
   "description": "Create a decorative label with live text, color and style choices; download it as a text record.",
   "license": "MIT",
   "files": [
