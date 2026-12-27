@@ -1,0 +1,59 @@
+{
+  "component": "picnic-layout",
+  "baseline": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "package": "@brajesh31-dev/restart-picnic-layout",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "pattern": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Flowers",
+          "label": "Flowers"
+        },
+        {
+          "value": "Stars",
+          "label": "Stars"
+        },
+        {
+          "value": "Hearts",
+          "label": "Hearts"
+        }
+      ]
+    },
+    "clear": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "mat": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "pattern": "read selected pattern when activating empty place",
+    "clear": "click: empty all9 slots"
+  },
+  "runtime": "picnic-layout.js",
+  "illustration": "assets/picnic-layout.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
