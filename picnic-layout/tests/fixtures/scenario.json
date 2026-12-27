@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "component": "picnic-layout",
+  "scenario": "Source-specific Picnic Layout native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/9 PLACES"
+    },
+    {
+      "kind": "count",
+      "selector": "#mat button",
+      "expected": 9
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mat button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/9 PLACES"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#mat button:first-child",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#pattern",
+        "value": "Stars"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/9 PLACES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mat button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/9 PLACES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mat button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/9 PLACES"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#mat button:first-child",
+          "name": "aria-pressed",
+          "expected": "false"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mat button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/9 PLACES"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#mat button:first-child",
+          "name": "aria-label",
+          "expected": "Place 1: Stars"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/9 PLACES"
+        }
+      ]
+    }
+  ]
+}
