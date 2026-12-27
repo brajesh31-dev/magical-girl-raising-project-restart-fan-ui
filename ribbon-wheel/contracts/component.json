@@ -1,0 +1,71 @@
+{
+  "component": "ribbon-wheel",
+  "baseline": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "package": "@brajesh31-dev/restart-ribbon-wheel",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "a": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "10",
+        "value": "3"
+      }
+    },
+    "b": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "10",
+        "value": "3"
+      }
+    },
+    "c": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "10",
+        "value": "4"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "wheel": {
+      "tag": "div",
+      "attributes": {
+        "class": "wheel"
+      }
+    },
+    "ratios": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "a": "input: Raspberry toy weight",
+    "b": "input: Lavender toy weight",
+    "c": "input: Mint toy weight"
+  },
+  "runtime": "ribbon-wheel.js",
+  "illustration": "assets/ribbon-wheel.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
