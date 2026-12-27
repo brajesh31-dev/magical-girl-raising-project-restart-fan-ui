@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/restart-event-overlap",
   "version": "0.1.0",
+  "private": true,
   "description": "Compare two fictional events on a timeline, compute overlapping minutes from editable start and duration.",
   "license": "MIT",
   "files": [
