@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "component": "sticker-roster",
+  "scenario": "Source-specific Sticker Roster native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 SWAPS"
+    },
+    {
+      "kind": "count",
+      "selector": "#slots button",
+      "expected": 4
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#slots button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#slots button:first-child",
+          "name": "aria-pressed",
+          "expected": "true"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SWAPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#slots button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#slots button:first-child",
+          "name": "aria-pressed",
+          "expected": "false"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SWAPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#slots button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#slots button:first-child",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#slots button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SWAPS"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Swapped stickers"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SWAPS"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Swapped stickers"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SWAPS"
+        }
+      ]
+    }
+  ]
+}
