@@ -1,0 +1,63 @@
+{
+  "component": "star-mobile",
+  "baseline": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "package": "@brajesh31-dev/restart-star-mobile",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "spacing": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "25",
+        "max": "80",
+        "value": "55"
+      }
+    },
+    "drop": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "30",
+        "max": "150",
+        "value": "90"
+      }
+    },
+    "rot": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "180",
+        "value": "0"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "stars": {
+      "tag": "g",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "spacing": "input: horizontal decorative spread",
+    "drop": "input: mock drop coordinate",
+    "rot": "input: glyph rotation"
+  },
+  "runtime": "star-mobile.js",
+  "illustration": "assets/star-mobile.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
