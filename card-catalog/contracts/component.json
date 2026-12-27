@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "card-catalog",
+  "baselineCommit": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "source": {
+    "entry": "index.html",
+    "script": "card-catalog.js",
+    "style": "card-catalog.css",
+    "art": "assets/card-catalog.webp",
+    "sha256": {
+      "index.html": "77d83adf9ff023f7cf38e32bf86dfcb7540408a13120d5948d701c212528c7ca",
+      "card-catalog.js": "1181314ec5423eb674d515a3226015bfeb3db85f3e8b4f0ccbc391420d9c2895",
+      "card-catalog.css": "b51c7311f2548fd43d2800f66e4d417b1993c95bbed089fbd9f36a6d41c37b04",
+      "assets/card-catalog.webp": "828b3a89864ad2c451518e29b54f36b958cc19b2936e10e6aa93bb5cc656cfcc"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/restart-card-catalog",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#query",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "query",
+        "type": "search"
+      }
+    },
+    {
+      "selector": "#sort",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "sort"
+      }
+    },
+    {
+      "selector": "#kind",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "kind"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#catalog",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "catalog",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed decorative cards filtered by lowercase untrimmed title query and exact kind, sorted A–Z or Z–A by title. All clears category restriction only; query retained. Card symbols and text are static, no real catalog lookup."
+}
