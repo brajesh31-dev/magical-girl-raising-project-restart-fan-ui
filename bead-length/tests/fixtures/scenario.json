@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "bead-length",
+  "scenario": "Native bead count 2–20, size and gaps generate n decorative spans and text n×size+(n−1)×gap in mock mm. CSS multiplies each size/gap by three pixels, not actual physical scale. Zero gap valid. No manufacture, craft safety or export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#length",
+      "expected": "78 mm"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#number",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#length",
+          "expected": "98 mm"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#gap",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#length",
+          "expected": "80 mm"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#size",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#length",
+          "expected": "40 mm"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
