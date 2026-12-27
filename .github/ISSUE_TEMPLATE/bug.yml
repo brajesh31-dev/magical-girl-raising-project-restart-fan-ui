@@ -1,0 +1,31 @@
+
+name: Reproducible native control defect
+description: Report an actual fictional-model or gallery interaction.
+title: "[Bug]: "
+body:
+  - type: input
+    id: target
+    attributes:
+      label: Chapter and exact source revision
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Synthetic steps
+      description: Native action sequence, browser/viewport and model values.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected versus actual native state
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Boundaries
+      options:
+        - label: No protected art, private data, actual guest/booking records, credentials or harmful guidance.
+          required: true
