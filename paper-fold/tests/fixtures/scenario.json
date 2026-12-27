@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "component": "paper-fold",
+  "scenario": "Source-specific Paper Fold native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 FOLDS"
+    },
+    {
+      "kind": "count",
+      "selector": "#fold path",
+      "expected": 6
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#folds",
+        "value": "9"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "9 FOLDS"
+        },
+        {
+          "kind": "count",
+          "selector": "#fold path",
+          "expected": 9
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "40"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "9 FOLDS"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#fold path:first-child",
+          "name": "d",
+          "expected": "M120 120 L80 28 L120 12 L160 28 Z"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#folds",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 FOLDS"
+        },
+        {
+          "kind": "count",
+          "selector": "#fold path",
+          "expected": 3
+        }
+      ]
+    }
+  ]
+}
