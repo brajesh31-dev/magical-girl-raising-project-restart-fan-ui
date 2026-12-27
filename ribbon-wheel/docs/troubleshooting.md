@@ -1,0 +1,28 @@
+# Ribbon Wheel: diagnosis and verification
+
+[Fixture](../tests/fixtures/scenario.json) · [Data contract](data-contract.md) · [Static test](../tests/contract.test.cjs)
+
+## State-specific diagnosis
+
+Displayed rounded proportions can sum99.9 or100.1. CSS uses unrounded cumulative stop values. Native inputs supply positive integer bounds; no separate validation or real color/material model. No file output.
+
+Start from a fresh standalone page; compare the actual count/label/property and check event notifications against [native input table](data-contract.md#native-controls). If a dynamic target was replaced, reacquire it rather than holding a stale element.
+
+## Reproduction
+
+Set first6: total13, Raspberry46.2%, Lavender23.1%, Mint30.8%. Set second6, total16, ratios37.5/37.5/25.0. Set third6, all equal33.3%. No fabric output.
+
+Inspect the exact selector and all expected assertions in the fixture. Do not remove a disabled guard, change a numeric result or relax an assertion simply to pass a test.
+
+## Verification commands
+
+From the repository root:
+
+```sh
+node --check ribbon-wheel/ribbon-wheel.js
+node --test ribbon-wheel/tests/contract.test.cjs
+```
+
+Static checks verify syntax and declared source contracts, not browser interaction or layout. Existing [repository browser tests](../../tools/test-components.cjs) remain available when the supported browser runtime is installed; run the interaction scenario in a fresh document separately. No actual browser tests, audio or export actions were executed in this documentation pass. Report failures with synthetic inputs, expected/actual state, browser and width, not credentials or real information.
+
+Source gallery art paths are separate from code-only distribution. A missing illustration is not an authorization to reconstruct or redistribute it; use authorized host assets. Review [integration](integration.md) for artifact boundaries and conditional install command.
