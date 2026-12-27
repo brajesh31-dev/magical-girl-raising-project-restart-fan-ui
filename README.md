@@ -14,7 +14,7 @@
 - [Component catalogue](#component-catalogue)
 - [Worked chapter recipes](#worked-chapter-recipes)
 - [Architecture and state](#architecture-and-state)
-- [Strict candidate edition](#strict-candidate-edition)
+- [Verified original-code edition](#verified-original-code-edition)
 - [Verification and accessibility](#verification-and-accessibility)
 - [Governance and support](#governance-and-support)
 
@@ -36,39 +36,39 @@ Lavender, raspberry and mint scrapbook surfaces complement real native state and
 
 ## Component catalogue
 
-All 25 source pages remain. Each has its original illustration; strict candidate status is conditional and does not assert any public version.
+All 25 source pages remain. Each has its original illustration; 24 controls have verified public GitHub Packages v0.1.0; Sticker Roster remains source-only.
 
-| Group | Original source and image | Actual fictional operation | Proposed v0.1.0 |
+| Group | Original source and image | Actual fictional operation | Verified GitHub v0.1.0 |
 |---|---|---|---|
 | Friends | ![Existing Sticker Roster illustration](sticker-roster/assets/sticker-roster.webp) [Sticker Roster](sticker-roster/) | Swap four illustrated character stickers between festival helper slots; undo swaps with keyboard-friendly buttons. | Source-only (fixed art and named runtime) |
-| Crafts | ![Existing Charm Tray illustration](charm-tray/assets/charm-tray.webp) [Charm Tray](charm-tray/) | Allocate decorative charms to a tray with a capacity of eight, adjusting quantities and tracking remaining space. | @brajesh31-dev/restart-charm-tray@0.1.0 candidate |
-| Crafts | ![Existing Ribbon Wheel illustration](ribbon-wheel/assets/ribbon-wheel.webp) [Ribbon Wheel](ribbon-wheel/) | Adjust three ribbon proportions to create a live circular palette, normalized to 100 percent. | @brajesh31-dev/restart-ribbon-wheel@0.1.0 candidate |
-| Festival | ![Existing Flower Workshops illustration](flower-workshops/assets/flower-workshops.webp) [Flower Workshops](flower-workshops/) | Add local fictional room/time-slot entries; reject identical room+slot; remove. | @brajesh31-dev/restart-flower-workshops@0.1.0 candidate |
-| Puzzles | ![Existing Mosaic Painter illustration](mosaic-painter/assets/mosaic-painter.webp) [Mosaic Painter](mosaic-painter/) | Paint individual mosaic squares using three candy colors, undo individual strokes or clear. | @brajesh31-dev/restart-mosaic-painter@0.1.0 candidate |
-| Friends | ![Existing Supply Split illustration](supply-split/assets/supply-split.webp) [Supply Split](supply-split/) | Divide a fictional craft-supply total evenly among teams and display leftovers. | @brajesh31-dev/restart-supply-split@0.1.0 candidate |
-| Crafts | ![Existing Label Maker illustration](label-maker/assets/label-maker.webp) [Label Maker](label-maker/) | Live decorative label text/background/border style; local JSON download definition. | @brajesh31-dev/restart-label-maker@0.1.0 candidate |
-| Festival | ![Existing Picnic Layout illustration](picnic-layout/assets/picnic-layout.webp) [Picnic Layout](picnic-layout/) | Place removable placemats in a 3 by 3 picnic layout, with a live capacity count. | @brajesh31-dev/restart-picnic-layout@0.1.0 candidate |
-| Festival | ![Existing Bloom Calendar illustration](bloom-calendar/assets/bloom-calendar.webp) [Bloom Calendar](bloom-calendar/) | Mark days of a fictional seven-day flower schedule and count selected days. | @brajesh31-dev/restart-bloom-calendar@0.1.0 candidate |
-| Art | ![Existing Star Mobile illustration](star-mobile/assets/star-mobile.webp) [Star Mobile](star-mobile/) | Adjust decorative star positions and rotation using a live SVG mobile. | @brajesh31-dev/restart-star-mobile@0.1.0 candidate |
-| Art | ![Existing Paper Fold illustration](paper-fold/assets/paper-fold.webp) [Paper Fold](paper-fold/) | Preview a symmetric paper motif generated from adjustable fold count and opening angle. | @brajesh31-dev/restart-paper-fold@0.1.0 candidate |
-| Art | ![Existing Cross Stitch illustration](cross-stitch/assets/cross-stitch.webp) [Cross Stitch](cross-stitch/) | Draw a fictional six-by-six embroidery chart with mirrored cells and undo. | @brajesh31-dev/restart-cross-stitch@0.1.0 candidate |
-| Crafts | ![Existing Card Catalog illustration](card-catalog/assets/card-catalog.webp) [Card Catalog](card-catalog/) | Filter and sort a fictional illustrated collection by charm category and title. | @brajesh31-dev/restart-card-catalog@0.1.0 candidate |
-| Art | ![Existing Lantern String illustration](lantern-string/assets/lantern-string.webp) [Lantern String](lantern-string/) | Arrange a string of colored lanterns with adjustable glow and a live patterned preview. | @brajesh31-dev/restart-lantern-string@0.1.0 candidate |
-| Friends | ![Existing Friend Card illustration](friend-card/assets/friend-card.webp) [Friend Card](friend-card/) | Compose a fictional friendship card with a live decorated preview and downloadable plain text. | @brajesh31-dev/restart-friend-card@0.1.0 candidate |
-| Festival | ![Existing Seat Plan illustration](seat-plan/assets/seat-plan.webp) [Seat Plan](seat-plan/) | Assign synthetic guest to one empty toy seat; clicking occupied seat releases; duplicates rejected. | @brajesh31-dev/restart-seat-plan@0.1.0 candidate |
-| Crafts | ![Existing Bead Length illustration](bead-length/assets/bead-length.webp) [Bead Length](bead-length/) | Calculate decorative virtual bead-string length from the chosen quantity and spacing; preview bead array. | @brajesh31-dev/restart-bead-length@0.1.0 candidate |
-| Friends | ![Existing Scrapbook Order illustration](scrapbook-order/assets/scrapbook-order.webp) [Scrapbook Order](scrapbook-order/) | Reorder fictional scrapbook pages using move-up and move-down controls; undo the last change. | @brajesh31-dev/restart-scrapbook-order@0.1.0 candidate |
-| Art | ![Existing Rosette Studio illustration](rosette-studio/assets/rosette-studio.webp) [Rosette Studio](rosette-studio/) | Construct a decorative rosette with adjustable petal count, size and alternating colors. | @brajesh31-dev/restart-rosette-studio@0.1.0 candidate |
-| Festival | ![Existing Event Overlap illustration](event-overlap/assets/event-overlap.webp) [Event Overlap](event-overlap/) | Compare two fictional events on a timeline, compute overlapping minutes from editable start and duration. | @brajesh31-dev/restart-event-overlap@0.1.0 candidate |
-| Puzzles | ![Existing Symbol Match illustration](symbol-match/assets/symbol-match.webp) [Symbol Match](symbol-match/) | Reveal two cards to match four decorative symbol pairs; unmatched cards can be hidden again. | @brajesh31-dev/restart-symbol-match@0.1.0 candidate |
-| Puzzles | ![Existing Garden Path illustration](garden-path/assets/garden-path.webp) [Garden Path](garden-path/) | Trace a path through a whimsical grid using arrow buttons, with blocked flower beds and step count. | @brajesh31-dev/restart-garden-path@0.1.0 candidate |
-| Puzzles | ![Existing Quilt Turn illustration](quilt-turn/assets/quilt-turn.webp) [Quilt Turn](quilt-turn/) | Rotate six decorative quilt tiles one quarter turn at a time; compare their orientations with target. | @brajesh31-dev/restart-quilt-turn@0.1.0 candidate |
-| Puzzles | ![Existing Constellation Lines illustration](constellation-lines/assets/constellation-lines.webp) [Constellation Lines](constellation-lines/) | Connect numbered decorative stars in any order, track unique edges and undo the last connection. | @brajesh31-dev/restart-constellation-lines@0.1.0 candidate |
-| Friends | ![Existing Garden Checklist illustration](garden-checklist/assets/garden-checklist.webp) [Garden Checklist](garden-checklist/) | Add, complete and remove fictional garden decoration tasks with a live progress meter. | @brajesh31-dev/restart-garden-checklist@0.1.0 candidate |
+| Crafts | ![Existing Charm Tray illustration](charm-tray/assets/charm-tray.webp) [Charm Tray](charm-tray/) | Allocate decorative charms to a tray with a capacity of eight, adjusting quantities and tracking remaining space. | @brajesh31-dev/restart-charm-tray@0.1.0 (GitHub verified) |
+| Crafts | ![Existing Ribbon Wheel illustration](ribbon-wheel/assets/ribbon-wheel.webp) [Ribbon Wheel](ribbon-wheel/) | Adjust three ribbon proportions to create a live circular palette, normalized to 100 percent. | @brajesh31-dev/restart-ribbon-wheel@0.1.0 (GitHub verified) |
+| Festival | ![Existing Flower Workshops illustration](flower-workshops/assets/flower-workshops.webp) [Flower Workshops](flower-workshops/) | Add local fictional room/time-slot entries; reject identical room+slot; remove. | @brajesh31-dev/restart-flower-workshops@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Mosaic Painter illustration](mosaic-painter/assets/mosaic-painter.webp) [Mosaic Painter](mosaic-painter/) | Paint individual mosaic squares using three candy colors, undo individual strokes or clear. | @brajesh31-dev/restart-mosaic-painter@0.1.0 (GitHub verified) |
+| Friends | ![Existing Supply Split illustration](supply-split/assets/supply-split.webp) [Supply Split](supply-split/) | Divide a fictional craft-supply total evenly among teams and display leftovers. | @brajesh31-dev/restart-supply-split@0.1.0 (GitHub verified) |
+| Crafts | ![Existing Label Maker illustration](label-maker/assets/label-maker.webp) [Label Maker](label-maker/) | Live decorative label text/background/border style; local JSON download definition. | @brajesh31-dev/restart-label-maker@0.1.0 (GitHub verified) |
+| Festival | ![Existing Picnic Layout illustration](picnic-layout/assets/picnic-layout.webp) [Picnic Layout](picnic-layout/) | Place removable placemats in a 3 by 3 picnic layout, with a live capacity count. | @brajesh31-dev/restart-picnic-layout@0.1.0 (GitHub verified) |
+| Festival | ![Existing Bloom Calendar illustration](bloom-calendar/assets/bloom-calendar.webp) [Bloom Calendar](bloom-calendar/) | Mark days of a fictional seven-day flower schedule and count selected days. | @brajesh31-dev/restart-bloom-calendar@0.1.0 (GitHub verified) |
+| Art | ![Existing Star Mobile illustration](star-mobile/assets/star-mobile.webp) [Star Mobile](star-mobile/) | Adjust decorative star positions and rotation using a live SVG mobile. | @brajesh31-dev/restart-star-mobile@0.1.0 (GitHub verified) |
+| Art | ![Existing Paper Fold illustration](paper-fold/assets/paper-fold.webp) [Paper Fold](paper-fold/) | Preview a symmetric paper motif generated from adjustable fold count and opening angle. | @brajesh31-dev/restart-paper-fold@0.1.0 (GitHub verified) |
+| Art | ![Existing Cross Stitch illustration](cross-stitch/assets/cross-stitch.webp) [Cross Stitch](cross-stitch/) | Draw a fictional six-by-six embroidery chart with mirrored cells and undo. | @brajesh31-dev/restart-cross-stitch@0.1.0 (GitHub verified) |
+| Crafts | ![Existing Card Catalog illustration](card-catalog/assets/card-catalog.webp) [Card Catalog](card-catalog/) | Filter and sort a fictional illustrated collection by charm category and title. | @brajesh31-dev/restart-card-catalog@0.1.0 (GitHub verified) |
+| Art | ![Existing Lantern String illustration](lantern-string/assets/lantern-string.webp) [Lantern String](lantern-string/) | Arrange a string of colored lanterns with adjustable glow and a live patterned preview. | @brajesh31-dev/restart-lantern-string@0.1.0 (GitHub verified) |
+| Friends | ![Existing Friend Card illustration](friend-card/assets/friend-card.webp) [Friend Card](friend-card/) | Compose a fictional friendship card with a live decorated preview and downloadable plain text. | @brajesh31-dev/restart-friend-card@0.1.0 (GitHub verified) |
+| Festival | ![Existing Seat Plan illustration](seat-plan/assets/seat-plan.webp) [Seat Plan](seat-plan/) | Assign synthetic guest to one empty toy seat; clicking occupied seat releases; duplicates rejected. | @brajesh31-dev/restart-seat-plan@0.1.0 (GitHub verified) |
+| Crafts | ![Existing Bead Length illustration](bead-length/assets/bead-length.webp) [Bead Length](bead-length/) | Calculate decorative virtual bead-string length from the chosen quantity and spacing; preview bead array. | @brajesh31-dev/restart-bead-length@0.1.0 (GitHub verified) |
+| Friends | ![Existing Scrapbook Order illustration](scrapbook-order/assets/scrapbook-order.webp) [Scrapbook Order](scrapbook-order/) | Reorder fictional scrapbook pages using move-up and move-down controls; undo the last change. | @brajesh31-dev/restart-scrapbook-order@0.1.0 (GitHub verified) |
+| Art | ![Existing Rosette Studio illustration](rosette-studio/assets/rosette-studio.webp) [Rosette Studio](rosette-studio/) | Construct a decorative rosette with adjustable petal count, size and alternating colors. | @brajesh31-dev/restart-rosette-studio@0.1.0 (GitHub verified) |
+| Festival | ![Existing Event Overlap illustration](event-overlap/assets/event-overlap.webp) [Event Overlap](event-overlap/) | Compare two fictional events on a timeline, compute overlapping minutes from editable start and duration. | @brajesh31-dev/restart-event-overlap@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Symbol Match illustration](symbol-match/assets/symbol-match.webp) [Symbol Match](symbol-match/) | Reveal two cards to match four decorative symbol pairs; unmatched cards can be hidden again. | @brajesh31-dev/restart-symbol-match@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Garden Path illustration](garden-path/assets/garden-path.webp) [Garden Path](garden-path/) | Trace a path through a whimsical grid using arrow buttons, with blocked flower beds and step count. | @brajesh31-dev/restart-garden-path@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Quilt Turn illustration](quilt-turn/assets/quilt-turn.webp) [Quilt Turn](quilt-turn/) | Rotate six decorative quilt tiles one quarter turn at a time; compare their orientations with target. | @brajesh31-dev/restart-quilt-turn@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Constellation Lines illustration](constellation-lines/assets/constellation-lines.webp) [Constellation Lines](constellation-lines/) | Connect numbered decorative stars in any order, track unique edges and undo the last connection. | @brajesh31-dev/restart-constellation-lines@0.1.0 (GitHub verified) |
+| Friends | ![Existing Garden Checklist illustration](garden-checklist/assets/garden-checklist.webp) [Garden Checklist](garden-checklist/) | Add, complete and remove fictional garden decoration tasks with a live progress meter. | @brajesh31-dev/restart-garden-checklist@0.1.0 (GitHub verified) |
 
 ## Worked chapter recipes
 
-These synthetic expected outcomes are source-derived from existing native browser scenarios and handlers, not a new observed test pass. Original named motifs/host values stay source-only and are not repeated in candidate package documentation. No real records, bookings, communications, export files or audio produced in this audit.
+These synthetic expected outcomes are source-derived; the separate hosted source contract suite passed all 75 browser cases. Original named motifs/host values stay source-only and are not repeated in code-only package documentation. No real records, bookings, communications, export files or audio produced in this audit.
 
 ### Sticker Roster
 
@@ -287,11 +287,11 @@ flowchart TD
 
 The source scripts are document-global native IIFEs with each chapter owning local controls/state, not exported component factories/custom elements or custom event API. A strict consumer requires compatible host markup, labels and isolated document. Source authorized markup and art can be detached test fixtures, not archive content or runtime fallback. Generic Friend Card and Seat Plan input values come from host; original named defaults/options remain in source only. See [Architecture](docs/ARCHITECTURE.md), [Installation](docs/INSTALLATION.md).
 
-## Strict candidate edition
+## Verified original-code edition
 
 Audited source baseline 2f088ff0349a2786d9f82c081b365444bd11d87a. Original source 25 controls and 26 illustrated assets remain, original manifest names/version preserved with a private guard planned. Existing local illustrated archive tests include HTML and art; no strict public package availability follows.
 
-Proposed v0.1.0 strict original-code archive uses 24 eligible generic JS/CSS pairs and umbrella. Sticker Roster remains entirely source-only due fixed CSS WebP and named runtime; do not rewrite the art or values to force eligibility. Generic Friend Card/Seat Plan consume neutral synthetic host values. Candidate identities follow @brajesh31-dev/restart-<slug>@0.1.0, umbrella @brajesh31-dev/magical-girl-raising-project-restart-fan-ui@0.1.0. Across distinct GitHub organization, personal npm and organization npm forms: 25 candidates each, 75 offline variants only after actual build/verification. Public npm staging deferred.
+Verified v0.1.0 strict original-code archive uses 24 eligible generic JS/CSS pairs and umbrella. Sticker Roster remains entirely source-only due fixed CSS WebP and named runtime; do not rewrite the art or values to force eligibility. Generic Friend Card/Seat Plan consume neutral synthetic host values. Verified GitHub identities follow @brajesh31-dev/restart-<slug>@0.1.0, umbrella @brajesh31-dev/magical-girl-raising-project-restart-fan-ui@0.1.0. Across distinct GitHub organization, personal npm and organization npm forms: 25 verified archives each, 75 total offline-verified variants. Public npm staging deferred.
 
 Strict content exact audited original JS/CSS and approved code-focused docs/license/necessary metadata only; no HTML, all art including neutral replacements, examples, protected names beyond required identity, media/audio, new source-side types or tooling/dependencies. No prior public release asserted at baseline or new package claim.
 
@@ -299,7 +299,7 @@ Only after obtaining actual verified local tarball, install in separate clean of
 
     npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
 
-Check real manifest exports and actual installed JS/CSS response paths/bytes for candidate browser tests using separately authorized host fixture markup/art. Source fallback invalidates installed provenance. See [Package inventory](docs/PACKAGES.md), [Release](docs/RELEASE.md), [Notice](NOTICE.md).
+Check real manifest exports and actual installed JS/CSS response paths/bytes for installed browser tests using separately authorized host fixture markup/art. Source fallback invalidates installed provenance. See [Package inventory](docs/PACKAGES.md), [Release](docs/RELEASE.md), [Notice](NOTICE.md).
 
 ## Verification and accessibility
 
@@ -318,10 +318,20 @@ Native labels/buttons, keyboard focus, textual summaries, pressed/disabled feedb
 | Guide | Purpose |
 |---|---|
 | [Architecture](docs/ARCHITECTURE.md) · [Installation](docs/INSTALLATION.md) | Native isolated documents and strict host integration |
-| [Package inventory](docs/PACKAGES.md) · [Release](docs/RELEASE.md) | Exact candidates, source hold, installed/registry gates |
+| [Package inventory](docs/PACKAGES.md) · [Release](docs/RELEASE.md) | Exact verified artifacts, source hold, installed/registry gates |
 | [Testing](docs/TESTING.md) · [Accessibility](docs/ACCESSIBILITY.md) | Native evidence and limitations |
 | [Security](SECURITY.md) · [Privacy](PRIVACY.md) | Private reporting and fictional local records |
 | [Design](DESIGN.md) · [Notice](NOTICE.md) · [License](LICENSE) | Visual, original software rights |
 | [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Changelog](CHANGELOG.md) | Meaningful fixes and truthful status |
 
 Use only peaceful invented scrapbook/craft tokens; no actual communications, reservations, file exports, navigation or targeting, physical/hazard procedures, clinical profiling, protected media, music/audio or external actions.
+
+## Verified release and archive inventory
+
+The [v0.1.0 distribution inventory](docs/STAGING-INVENTORY.md) records 25 verified public GitHub package versions and named prereleases (24 controls plus umbrella) with 75 matching release attachments. Fifty public npm scope-specific archive variants are prepared offline, not submitted. All 26 canonical Pages URLs, sitemap and robots.txt responded HTTP 200.
+
+    npm install @brajesh31-dev/magical-girl-raising-project-restart-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+
+## Public release download (no registry authentication)
+
+[Umbrella v0.1.0 archive](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui/releases/download/v0.1.0/brajesh31-dev-magical-girl-raising-project-restart-fan-ui-0.1.0.tgz) · [Bead Length v0.1.0 archive](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui/releases/download/bead-length-v0.1.0/brajesh31-dev-restart-bead-length-0.1.0.tgz). Both actual signed-out downloads matched the recorded SHA-256 and independently installed successfully in clean offline consumers with scripts disabled. GitHub Packages may require registry authentication; this release-file route does not. Use exact versioned release links, not the Latest shortcut for preview releases. Public npm staging remains deferred.
