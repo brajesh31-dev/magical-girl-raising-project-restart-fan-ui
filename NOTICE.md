@@ -1,0 +1,8 @@
+
+# Original software and rights
+
+This independent Magical Girl Raising Project Restart-inspired scrapbook is unofficial and non-endorsed, not an anime product or affiliated service. Underlying anime IP, character designs/names and trademarks remain with respective owners. The 26 existing source WebP illustrations are original generated fan-inspired scenes, not official frames, logos or copied manga/dialogue.
+
+Original MIT grant applies to software only; fan artwork and underlying IP are not relicensed. Preserve all original source artwork and original-author notices. Proposed strict v0.1.0 contains 24 eligible generic JS/CSS pairs plus umbrella, approved code-focused docs/license/necessary metadata. Sticker Roster remains entirely source-only because fixed CSS art and named runtime; no rewriting for eligibility. Generic Friend Card/Seat Plan host text values must be neutral and not include source named defaults/options. Exclude all HTML, original and generated neutral artwork, examples, named data beyond required identity, source-side new declaration files, media/audio and tooling.
+
+Consumer supplies own compatible native markup and independently cleared presentation. Historical illustrated local archive shape not permission for external art distribution. The peaceful fictional models do not constitute medical, navigation/targeting, physical construction, actual communications, bookings or personal records services. No harmful guidance, coercion, protected music, soundtrack or audio. No actual new release or npm staging asserted. See [Security](SECURITY.md), [Support](SUPPORT.md), [Package inventory](docs/PACKAGES.md).
