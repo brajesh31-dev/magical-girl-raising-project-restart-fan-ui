@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "component": "star-mobile",
+  "scenario": "Source-specific Star Mobile native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "55 SPACING"
+    },
+    {
+      "kind": "count",
+      "selector": "#stars line",
+      "expected": 3
+    },
+    {
+      "kind": "count",
+      "selector": "#stars text",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#spacing",
+        "value": "40"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "40 SPACING"
+        },
+        {
+          "kind": "count",
+          "selector": "#stars line",
+          "expected": 3
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#drop",
+        "value": "100"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "40 SPACING"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#rot",
+        "value": "90"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "40 SPACING"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#stars text:first-of-type",
+          "name": "transform",
+          "expected": "rotate(90 110 130)"
+        }
+      ]
+    }
+  ]
+}
