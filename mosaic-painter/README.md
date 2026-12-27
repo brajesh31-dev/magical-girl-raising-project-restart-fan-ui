@@ -1,5 +1,23 @@
 # Mosaic Painter
 
+![Original fan-inspired decorative folio illustration](assets/mosaic-painter.webp)
+
 Paint individual mosaic squares using three candy colors, undo individual strokes or clear.
 
-Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional peaceful craft model only.
+[Usage](docs/usage.md) · [Native API](API.md) · [State and data](docs/data-contract.md) · [Accessibility](docs/accessibility.md) · [Integration](docs/integration.md) · [Design tokens](docs/design-tokens.md) · [Troubleshooting](docs/troubleshooting.md)
+
+## Implemented model
+
+Private 25-cell array initially white; activating tile assigns selected native paint color and pushes previous full array snapshot. Summary counts nonwhite cells (not distinct colors or number of strokes). Clear saves snapshot then empties to white; Undo pops previous state. No per-cell white option; no physical mosaic manufacture, pigment recipe or file output.
+
+## Worked interaction
+
+Default Rose: click tile1 gives1 PAINTED. Select Mint, repaint tile1 still1; paint tile2 gives2. Undo returns1, Clear returns0, Undo restores1. No material process.
+
+## Integration and rights
+
+Serve the [standalone page](index.html) with the exact [script](mosaic-painter.js), [stylesheet](mosaic-painter.css) and its source illustration path. This is a fictional independent decorative craft and toy model interface, not an official product, real service, scientific calibration, weather forecast or navigation tool. Original software and illustration rights remain distinct. No personal data, network requests or durable storage are required for the original interaction. The module is a browser IIFE with document-wide selectors; no exported class, mount API, custom event or event.detail contract exists. MIT is for original code only ([LICENSE](LICENSE)). Source version and reserved package identity: `@brajesh31-dev/restart-mosaic-painter@0.1.0`. A separately reviewed code-only v0.1.0 candidate preserves original JS/CSS; the illustrated HTML, artwork, neutral SVG and source documentation/examples are excluded. New type-only selector documentation is not automatically shipped. Public npm submission remains deferred; no publication asserted.
+
+## Verification
+
+[Native contract](contracts/component.json), [type-only selectors](types/component.d.ts), [source-derived scenario](tests/fixtures/scenario.json) and [static test](tests/contract.test.cjs) accompany the original runtime. Static syntax and contract checks are not proof of browser behavior, contrast, accessibility or deployed status. The fixture describes expected actual native actions; browser installation/interaction checks are independent. No original source, artwork or export changed.
