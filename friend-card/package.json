@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/restart-friend-card",
   "version": "0.1.0",
+  "private": true,
   "description": "Compose a fictional friendship card with a live decorated preview and downloadable plain text.",
   "license": "MIT",
   "files": [
