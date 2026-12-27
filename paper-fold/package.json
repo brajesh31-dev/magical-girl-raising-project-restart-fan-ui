@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/restart-paper-fold",
   "version": "0.1.0",
+  "private": true,
   "description": "Preview a symmetric paper motif generated from adjustable fold count and opening angle.",
   "license": "MIT",
   "files": [
