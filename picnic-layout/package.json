@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/restart-picnic-layout",
   "version": "0.1.0",
+  "private": true,
   "description": "Place removable placemats in a 3 by 3 picnic layout, with a live capacity count.",
   "license": "MIT",
   "files": [
