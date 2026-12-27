@@ -1,0 +1,61 @@
+{
+  "component": "supply-split",
+  "baseline": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "package": "@brajesh31-dev/restart-supply-split",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "count": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "0",
+        "max": "100",
+        "value": "17"
+      }
+    },
+    "teams": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "2",
+        "max": "6",
+        "value": "3"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "share": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "left": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "count": "input: effective fictional count clamp/floor",
+    "teams": "input: fictional team count"
+  },
+  "runtime": "supply-split.js",
+  "illustration": "assets/supply-split.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
