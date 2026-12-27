@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "component": "rosette-studio",
+  "scenario": "Source-specific Rosette Studio native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "8 PETALS"
+    },
+    {
+      "kind": "count",
+      "selector": "#rosette ellipse",
+      "expected": 8
+    },
+    {
+      "kind": "count",
+      "selector": "#rosette circle",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#petals",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 PETALS"
+        },
+        {
+          "kind": "count",
+          "selector": "#rosette ellipse",
+          "expected": 10
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#alt"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#rosette ellipse:nth-child(2)",
+          "name": "fill",
+          "expected": "#e68dc1"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 PETALS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#size",
+        "value": "60"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#rosette ellipse:first-child",
+          "name": "ry",
+          "expected": "60"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 PETALS"
+        }
+      ]
+    }
+  ]
+}
