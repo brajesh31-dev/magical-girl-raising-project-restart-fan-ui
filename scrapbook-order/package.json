@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/restart-scrapbook-order",
   "version": "0.1.0",
+  "private": true,
   "description": "Reorder fictional scrapbook pages using move-up and move-down controls; undo the last change.",
   "license": "MIT",
   "files": [
