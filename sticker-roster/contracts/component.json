@@ -1,0 +1,45 @@
+{
+  "component": "sticker-roster",
+  "baseline": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "package": "@brajesh31-dev/restart-sticker-roster",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "slots": {
+      "tag": "div",
+      "attributes": {
+        "class": "slots"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "undo": "click: prior slot permutation",
+    "reset": "click: reset indices, selection, history"
+  },
+  "runtime": "sticker-roster.js",
+  "illustration": "assets/sticker-roster.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
