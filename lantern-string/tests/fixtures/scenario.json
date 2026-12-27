@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "component": "lantern-string",
+  "scenario": "Count3–9, glow0–25 and selected pattern rebuild decorative spans with CSS background and shadow. Glow zero valid; count unaffected by color/brightness. No real electrical lighting, physical construction or audio. No export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5 LANTERNS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#number",
+        "value": "9"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "9 LANTERNS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#glow",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "9 LANTERNS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#scheme",
+        "value": "Mint"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "9 LANTERNS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#number",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 LANTERNS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
