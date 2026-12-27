@@ -1,0 +1,64 @@
+{
+  "component": "rosette-studio",
+  "baseline": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "package": "@brajesh31-dev/restart-rosette-studio",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "petals": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "4",
+        "max": "16",
+        "value": "8"
+      }
+    },
+    "size": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "20",
+        "max": "65",
+        "value": "47"
+      }
+    },
+    "alt": {
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox",
+        "checked": null
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "rosette": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 240 240",
+        "aria-label": "Decorative rosette"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "petals": "input: number of decorative ellipse nodes",
+    "size": "input: abstract geometry size",
+    "alt": "input: alternate colors checkbox"
+  },
+  "runtime": "rosette-studio.js",
+  "illustration": "assets/rosette-studio.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
