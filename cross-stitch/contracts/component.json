@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "component": "cross-stitch",
+  "baselineCommit": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "source": {
+    "entry": "index.html",
+    "script": "cross-stitch.js",
+    "style": "cross-stitch.css",
+    "art": "assets/cross-stitch.webp",
+    "sha256": {
+      "index.html": "d032e1e95fe42913251d6a7e720e6c2b785fc251fd92066a635a8bacc6e58989",
+      "cross-stitch.js": "54b967a93f5a2a10c35a8f600f5c66b5cfe59d1850f429e220306a4a0b3937a2",
+      "cross-stitch.css": "36ba64fdd93d24616f31e3cbf7515eb3cbb954da829efb49c85efbea087fb235",
+      "assets/cross-stitch.webp": "a911750a6b49c0f69169c5a11dd864e78c09fff2335436381ee8bf1e19163454"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/restart-cross-stitch",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#thread",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "thread"
+      }
+    },
+    {
+      "selector": "#mirror",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "type": "checkbox",
+        "id": "mirror",
+        "checked": null
+      }
+    },
+    {
+      "selector": "#stitch",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "stitch",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#stitch",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "stitch",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Thirty-six decorative cells, every click snapshots array and writes selected color; if Mirror enabled horizontal partner receives same color. Mirror only future clicks, repeated color still snapshots. Undo restores grid, no erase or export, no practical textile procedure."
+}
