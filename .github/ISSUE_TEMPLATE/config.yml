@@ -1,0 +1,9 @@
+
+blank_issues_enabled: false
+contact_links:
+  - name: Security and private reporting
+    url: https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui/blob/main/SECURITY.md
+    about: Follow private disclosure guidance for confidential findings.
+  - name: Support
+    url: https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui/blob/main/SUPPORT.md
+    about: Check actual original source and strict installed context.
