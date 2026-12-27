@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "component": "constellation-lines",
+  "baselineCommit": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "source": {
+    "entry": "index.html",
+    "script": "constellation-lines.js",
+    "style": "constellation-lines.css",
+    "art": "assets/constellation-lines.webp",
+    "sha256": {
+      "index.html": "9d25ac46605dba9c1f08070a2667f36a2c4801c9ceda561a6cc4f7eef0526447",
+      "constellation-lines.js": "67ca26890241bb4b37f79ea5ba1ad35b7f743dd271fc055ec203c0c512fa5e08",
+      "constellation-lines.css": "e741e61995f0adaa12713bf606384bd81aced0d46e47e930523f35880acf1652",
+      "assets/constellation-lines.webp": "485f43f6f5069ee23eebd6a539a1f4239b28c32e4518d3f18352d7b9d287a31d"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/restart-constellation-lines",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#from",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "from"
+      }
+    },
+    {
+      "selector": "#to",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "to"
+      }
+    },
+    {
+      "selector": "#connect",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "connect"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#sky",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "viewbox": "0 0 260 180",
+        "id": "sky",
+        "aria-label": "Star map"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed ornamental points. Connect reads unordered endpoint pair, identical endpoint and duplicate/reversed pair rejected without mutation; accepted pairs append, Undo removes latest. No actual astronomy, navigation, targeting, real coordinate calculations or export."
+}
