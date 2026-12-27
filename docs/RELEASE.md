@@ -1,11 +1,11 @@
 
-# Proposed strict v0.1.0 verification and release
+# Verified strict v0.1.0 release and verification
 
 Audit exact baseline 2f088ff0349a2786d9f82c081b365444bd11d87a: 25 original controls, 26 WebP illustrations, original source names/version with private guard planned. No new release or package availability asserted. Preserve original source and art; existing illustrated source archive tests separate from strict archive content.
 
 ## Scope
 
-24 generic exact original JS/CSS pairs plus umbrella with approved code-focused docs/license/metadata. Sticker Roster held entirely source-only due named runtime and fixed CSS atlas. Generic Friend Card/Seat Plan consumes synthetic host values; named original HTML/fixtures excluded. Strict excludes HTML, fan and neutral replacement artwork, examples, protected source names beyond required identity, new source-side types, media/audio and dependencies/tools. Three forms 25 candidate identities each, 75 total only if actually built.
+24 generic exact original JS/CSS pairs plus umbrella with approved code-focused docs/license/metadata. Sticker Roster held entirely source-only due named runtime and fixed CSS atlas. Generic Friend Card/Seat Plan consumes synthetic host values; named original HTML/fixtures excluded. Strict excludes HTML, fan and neutral replacement artwork, examples, protected source names beyond required identity, new source-side types, media/audio and dependencies/tools. Three forms 25 verified archive identities each, 75 total offline-verified.
 
 | Gate | Evidence required |
 |---|---|
@@ -24,4 +24,8 @@ Build fresh strict output, inspect real candidate tar metadata/entries, verify o
 
 Public npm staging deferred. Do not publish private source manifests, bypass platform owner verification/2FA, stage beyond reservation limits, overwrite artifacts or incur unauthorized charges. Before independently authorized GitHub publication align exact verified SHA/version/identity/digest and destination/visibility with scope. A failed lookup may be auth/network, not absent version; inspect actual partial effects and stop affected action before authorized retry. Separate actual release assets and package identity/integrity/visibility after action. Automatic GitHub source ZIP/tar may include existing public source artwork and isn't explicit strict artifact.
 
-Record exact source SHA/check outputs/run links/actual archive names-digests/results and held/unverified items; actual Pages route and package/release visibility only when verified. No current new publication claimed. See [Package inventory](PACKAGES.md), [Security](../SECURITY.md), [Testing](TESTING.md).
+Record exact source SHA/check outputs/run links/actual archive names-digests/results and held/unverified items; actual Pages route and package/release visibility only when verified. The completed GitHub-only publication record appears below. See [Package inventory](PACKAGES.md), [Security](../SECURITY.md), [Testing](TESTING.md).
+
+## Completed v0.1.0 publication record
+
+25 public GitHub package versions and named prereleases, with 75 exact attachments, verified against source commit `8b7a94c3baee0c2db53bb53125c0c23e9471e2df`. See the [verified inventory](STAGING-INVENTORY.md).
