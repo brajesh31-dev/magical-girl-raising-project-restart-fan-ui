@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/restart-supply-split",
   "version": "0.1.0",
+  "private": true,
   "description": "Divide a fictional craft-supply total evenly among teams and display leftovers.",
   "license": "MIT",
   "files": [
