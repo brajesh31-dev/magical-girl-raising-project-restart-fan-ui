@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "component": "bead-length",
+  "baselineCommit": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "source": {
+    "entry": "index.html",
+    "script": "bead-length.js",
+    "style": "bead-length.css",
+    "art": "assets/bead-length.webp",
+    "sha256": {
+      "index.html": "6be040c9f064688029c59ac6461c3cf4b6e37154e3e37ef56f3feaf22cd8a476",
+      "bead-length.js": "936882d45960743a68bf9d3f8cc9809cbd57b29a1832bd1021b4d7865d5eea02",
+      "bead-length.css": "c74751556d8652aec8757dc3edf3938482cd01f2d1c92e16c98bba573e2637cc",
+      "assets/bead-length.webp": "916e94b34c369f40de5e66ca9ba9759a9a1280408c122069561833578e767425"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/restart-bead-length",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#number",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "number",
+        "type": "range",
+        "min": "2",
+        "max": "20"
+      }
+    },
+    {
+      "selector": "#size",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "size",
+        "type": "range",
+        "min": "4",
+        "max": "12"
+      }
+    },
+    {
+      "selector": "#gap",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "gap",
+        "type": "range",
+        "min": "0",
+        "max": "5"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#beads",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "beads"
+      }
+    },
+    {
+      "selector": "#length",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "length",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native bead count 2–20, size and gaps generate n decorative spans and text n×size+(n−1)×gap in mock mm. CSS multiplies each size/gap by three pixels, not actual physical scale. Zero gap valid. No manufacture, craft safety or export."
+}
