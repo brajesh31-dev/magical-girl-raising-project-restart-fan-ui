@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "component": "flower-workshops",
+  "baselineCommit": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "source": {
+    "entry": "index.html",
+    "script": "flower-workshops.js",
+    "style": "flower-workshops.css",
+    "art": "assets/flower-workshops.webp",
+    "sha256": {
+      "index.html": "0ce194a7d71121068c549f96572d4cd33f3c428daa31338aa9b3a0869ba13cc8",
+      "flower-workshops.js": "4d936160028668b2a5bfe2b80f9ffd1657369ecf5fef77850ae4718857bf4c2c",
+      "flower-workshops.css": "a71eeb73cd535e227d9c57af997250d73065b6d4f601961588aa998dc555ced3",
+      "assets/flower-workshops.webp": "a519c6f8ad9e147ddcfe8ff5d4bdc27b61001aa0c1a109b7e513cb31a6734ca8"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/restart-flower-workshops",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#name",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "name"
+      }
+    },
+    {
+      "selector": "#room",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "room"
+      }
+    },
+    {
+      "selector": "#time",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "time"
+      }
+    },
+    {
+      "selector": "#book",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "book"
+      }
+    },
+    {
+      "selector": "#schedule",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "schedule",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#schedule",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "schedule",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Add trims nonempty invented workshop name and native room/time slot; rejects duplicate room+time pair, no date or duration logic. Remove splices chosen row, Add fields retained and previous status may persist after remove. No real reservation, workshop, event booking/payment or external communication."
+}
