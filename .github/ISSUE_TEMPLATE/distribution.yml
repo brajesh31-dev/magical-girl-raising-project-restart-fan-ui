@@ -1,0 +1,28 @@
+
+name: Code-only candidate or installed archive problem
+description: Report an exact package or installed runtime issue.
+title: "[Distribution]: "
+body:
+  - type: input
+    id: identity
+    attributes:
+      label: Scope, name, version, source SHA and archive digest
+      description: Local verified artifact or actual registry identity, individual or umbrella.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual installed paths and synthetic native reproduction
+      description: JS/CSS response paths/bytes evidence, compatible isolated host markup, expected/actual state.
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Boundaries
+      options:
+        - label: No real records, protected media, named source input values, secrets or actual bookings included.
+          required: true
+        - label: Offline archive readiness and actual registry availability are distinct.
+          required: true
