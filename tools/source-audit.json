@@ -1,0 +1,1193 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "repo": "brajesh31-dev/magical-girl-raising-project-restart-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "c8a487a9ad635f562c0b509f73ccb85ee87372359a5815ab70693a4899348bbb",
+  "umbrellaBaseName": "magical-girl-raising-project-restart-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "sticker-roster",
+      "reasons": [
+        "CSS references excluded fan artwork assets/sticker-roster.webp; JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "sticker-roster/sticker-roster.js": "fd7cf7eefd444e3c64ef53b93c5d11de9908fbe75a4f252e4f29bd4c2ea90da5",
+        "sticker-roster/sticker-roster.css": "2c8c7a60d64d5f58ee07c8f9fe2a0a9a291251231a3aae3eff493b924620f8e0"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "bead-length",
+      "baseName": "restart-bead-length",
+      "description": "Calculate decorative virtual bead-string length from the chosen quantity and spacing; preview bead array.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "beads",
+          "element": "div"
+        },
+        {
+          "id": "length",
+          "element": "p"
+        },
+        {
+          "id": "number",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "2",
+          "max": "20"
+        },
+        {
+          "id": "size",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "4",
+          "max": "12"
+        },
+        {
+          "id": "gap",
+          "element": "input",
+          "type": "range",
+          "value": "2",
+          "min": "0",
+          "max": "5"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "bead-length/bead-length.js": "936882d45960743a68bf9d3f8cc9809cbd57b29a1832bd1021b4d7865d5eea02",
+        "bead-length/bead-length.css": "c74751556d8652aec8757dc3edf3938482cd01f2d1c92e16c98bba573e2637cc"
+      }
+    },
+    {
+      "slug": "bloom-calendar",
+      "baseName": "restart-bloom-calendar",
+      "description": "Mark days of a fictional seven-day flower schedule and count selected days.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "week",
+          "element": "div"
+        },
+        {
+          "id": "flower",
+          "element": "select",
+          "options": [
+            {
+              "value": "Rose"
+            },
+            {
+              "value": "Daisy"
+            },
+            {
+              "value": "Tulip"
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "bloom-calendar/bloom-calendar.js": "62dfd94461114b786f4e6ca83ebc48fa3a4dfe6148eed1e201f8629fdde899e2",
+        "bloom-calendar/bloom-calendar.css": "98fc90fad573b91de1e29372bc2589500bf81b4fa60f062da67052c6e9249a2f"
+      }
+    },
+    {
+      "slug": "card-catalog",
+      "baseName": "restart-card-catalog",
+      "description": "Filter and sort a fictional illustrated collection by charm category and title.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "catalog",
+          "element": "div"
+        },
+        {
+          "id": "query",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "az"
+            },
+            {
+              "value": "za"
+            }
+          ]
+        },
+        {
+          "id": "kind",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Garden"
+            },
+            {
+              "value": "Sky"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "card-catalog/card-catalog.js": "1181314ec5423eb674d515a3226015bfeb3db85f3e8b4f0ccbc391420d9c2895",
+        "card-catalog/card-catalog.css": "b51c7311f2548fd43d2800f66e4d417b1993c95bbed089fbd9f36a6d41c37b04"
+      }
+    },
+    {
+      "slug": "charm-tray",
+      "baseName": "restart-charm-tray",
+      "description": "Allocate decorative charms to a tray with a capacity of eight, adjusting quantities and tracking remaining space.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tray",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "p"
+        },
+        {
+          "id": "charm",
+          "element": "select",
+          "options": [
+            {
+              "value": "Star"
+            },
+            {
+              "value": "Heart"
+            },
+            {
+              "value": "Moon"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "remove",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "charm-tray/charm-tray.js": "78ad425c70caeb027d4e142e4477896a8b0c07c2b3182c0be102f8e6f4931791",
+        "charm-tray/charm-tray.css": "cefc661ddc54ee015cff15693c9fecc37cca0d1d4fa36a457434ba715552b701"
+      }
+    },
+    {
+      "slug": "constellation-lines",
+      "baseName": "restart-constellation-lines",
+      "description": "Connect numbered decorative stars in any order, track unique edges and undo the last connection.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sky",
+          "element": "svg",
+          "viewbox": "0 0 260 180",
+          "aria-label": "Star map"
+        },
+        {
+          "id": "from",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            }
+          ]
+        },
+        {
+          "id": "to",
+          "element": "select",
+          "options": [
+            {
+              "value": "2"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            }
+          ]
+        },
+        {
+          "id": "connect",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "constellation-lines/constellation-lines.js": "67ca26890241bb4b37f79ea5ba1ad35b7f743dd271fc055ec203c0c512fa5e08",
+        "constellation-lines/constellation-lines.css": "e741e61995f0adaa12713bf606384bd81aced0d46e47e930523f35880acf1652"
+      }
+    },
+    {
+      "slug": "cross-stitch",
+      "baseName": "restart-cross-stitch",
+      "description": "Draw a fictional six-by-six embroidery chart with mirrored cells and undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stitch",
+          "element": "div"
+        },
+        {
+          "id": "thread",
+          "element": "select",
+          "options": [
+            {
+              "value": "#9e427f"
+            },
+            {
+              "value": "#147e77"
+            },
+            {
+              "value": "#7654a8"
+            }
+          ]
+        },
+        {
+          "id": "mirror",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "cross-stitch/cross-stitch.js": "54b967a93f5a2a10c35a8f600f5c66b5cfe59d1850f429e220306a4a0b3937a2",
+        "cross-stitch/cross-stitch.css": "36ba64fdd93d24616f31e3cbf7515eb3cbb954da829efb49c85efbea087fb235"
+      }
+    },
+    {
+      "slug": "event-overlap",
+      "baseName": "restart-event-overlap",
+      "description": "Compare two fictional events on a timeline, compute overlapping minutes from editable start and duration.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "timeline",
+          "element": "div"
+        },
+        {
+          "id": "overlap",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "20",
+          "min": "0",
+          "max": "120"
+        },
+        {
+          "id": "ad",
+          "element": "input",
+          "type": "range",
+          "value": "40",
+          "min": "15",
+          "max": "60"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "45",
+          "min": "0",
+          "max": "120"
+        },
+        {
+          "id": "bd",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "15",
+          "max": "60"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "event-overlap/event-overlap.js": "8fc4b03b47f608ff3f76ca35b825a20dcf25eb262a9e1bd75fa8e3a02cae1900",
+        "event-overlap/event-overlap.css": "f1f8531204b57e799790dfa6b369621fb65fcaecfbc9c429ae9863bc0f139ded"
+      }
+    },
+    {
+      "slug": "flower-workshops",
+      "baseName": "restart-flower-workshops",
+      "description": "Schedule fictional workshops into three spaces; reject overlapping reservations in the same room.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "schedule",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Flower folding"
+        },
+        {
+          "id": "room",
+          "element": "select",
+          "options": [
+            {
+              "value": "Rose"
+            },
+            {
+              "value": "Mint"
+            }
+          ]
+        },
+        {
+          "id": "time",
+          "element": "select",
+          "options": [
+            {
+              "value": "10:00"
+            },
+            {
+              "value": "11:00"
+            },
+            {
+              "value": "12:00"
+            }
+          ]
+        },
+        {
+          "id": "book",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "flower-workshops/flower-workshops.js": "4d936160028668b2a5bfe2b80f9ffd1657369ecf5fef77850ae4718857bf4c2c",
+        "flower-workshops/flower-workshops.css": "a71eeb73cd535e227d9c57af997250d73065b6d4f601961588aa998dc555ced3"
+      }
+    },
+    {
+      "slug": "friend-card",
+      "baseName": "restart-friend-card",
+      "description": "Compose a fictional friendship card with a live decorated preview and downloadable plain text.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "to",
+          "element": "h2"
+        },
+        {
+          "id": "message",
+          "element": "p"
+        },
+        {
+          "id": "from",
+          "element": "p"
+        },
+        {
+          "id": "recipient",
+          "element": "input",
+          "value": "Recipient A",
+          "maxlength": "45"
+        },
+        {
+          "id": "body",
+          "element": "textarea",
+          "maxlength": "250",
+          "value": "Thank you for helping at the festival!"
+        },
+        {
+          "id": "sender",
+          "element": "input",
+          "value": "Sender A",
+          "maxlength": "45"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "friend-card/friend-card.js": "8cf3084364faf552829ed57a1d9005aa3554a816652eb1fa9bdbe5512ef9c63a",
+        "friend-card/friend-card.css": "9179e71ef8b8adfda2ee4d6d08b404d0dc5a19e5da80b600f90fc2c88c617e0c"
+      }
+    },
+    {
+      "slug": "garden-checklist",
+      "baseName": "restart-garden-checklist",
+      "description": "Add, complete and remove fictional garden decoration tasks with a live progress meter.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tasks",
+          "element": "div"
+        },
+        {
+          "id": "progress",
+          "element": "progress",
+          "value": "0",
+          "max": "1"
+        },
+        {
+          "id": "new",
+          "element": "input",
+          "value": "Hang paper flowers",
+          "maxlength": "60"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "garden-checklist/garden-checklist.js": "7c3f7b147ec904e7a25f72db3e88aec1c2877abddda3bc052e6067ce9c97c135",
+        "garden-checklist/garden-checklist.css": "ecce995071140bf2ef7acd8a43a527c823af587d6f4d3736ce6549479a9c3225"
+      }
+    },
+    {
+      "slug": "garden-path",
+      "baseName": "restart-garden-path",
+      "description": "Trace a path through a whimsical grid using arrow buttons, with blocked flower beds and step count.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "path",
+          "element": "div"
+        },
+        {
+          "id": "steps",
+          "element": "p"
+        },
+        {
+          "id": "up",
+          "element": "button"
+        },
+        {
+          "id": "down",
+          "element": "button"
+        },
+        {
+          "id": "left",
+          "element": "button"
+        },
+        {
+          "id": "right",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "garden-path/garden-path.js": "73a02689b4f94ea0c6bc14cb1ffb2974c8abb233cbe8c2998a2a3e281d72604e",
+        "garden-path/garden-path.css": "a9bea5cbc68c3952b4ef9ac1f589b017f9784a8b520b8d4d8c874647aa711c46"
+      }
+    },
+    {
+      "slug": "label-maker",
+      "baseName": "restart-label-maker",
+      "description": "Create a decorative label with live text, color and style choices; download it as a text record.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "label",
+          "element": "div"
+        },
+        {
+          "id": "text",
+          "element": "input",
+          "value": "Ribbon box",
+          "maxlength": "40"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#f9cee9"
+            },
+            {
+              "value": "#d8caff"
+            },
+            {
+              "value": "#bdebdc"
+            }
+          ]
+        },
+        {
+          "id": "border",
+          "element": "select",
+          "options": [
+            {
+              "value": "solid"
+            },
+            {
+              "value": "dashed"
+            },
+            {
+              "value": "double"
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "label-maker/label-maker.js": "046fd6a4b5081e091d489a2d00f2879e077a465da3f55e619865b67dc340e314",
+        "label-maker/label-maker.css": "d863c73548dfea040c05cafea7b96954c2ce0aee8bc6d4960d5138eda67fa721"
+      }
+    },
+    {
+      "slug": "lantern-string",
+      "baseName": "restart-lantern-string",
+      "description": "Arrange a string of colored lanterns with adjustable glow and a live patterned preview.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "lanterns",
+          "element": "div"
+        },
+        {
+          "id": "number",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "3",
+          "max": "9"
+        },
+        {
+          "id": "glow",
+          "element": "input",
+          "type": "range",
+          "value": "12",
+          "min": "0",
+          "max": "25"
+        },
+        {
+          "id": "scheme",
+          "element": "select",
+          "options": [
+            {
+              "value": "Alternating"
+            },
+            {
+              "value": "Rose"
+            },
+            {
+              "value": "Mint"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lantern-string/lantern-string.js": "f4fa832238c7bac13a53ef71d5c18fe122a87c06888d67984b2526ab6cfa5c05",
+        "lantern-string/lantern-string.css": "34fae2817ea5384af58fb7106a5c19aa7775b458cb25cf75a4934f3de7cecfd9"
+      }
+    },
+    {
+      "slug": "mosaic-painter",
+      "baseName": "restart-mosaic-painter",
+      "description": "Paint individual mosaic squares using three candy colors, undo individual strokes or clear.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "mosaic",
+          "element": "div"
+        },
+        {
+          "id": "paint",
+          "element": "select",
+          "options": [
+            {
+              "value": "#dc87b7"
+            },
+            {
+              "value": "#a799e2"
+            },
+            {
+              "value": "#79cabb"
+            }
+          ]
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "mosaic-painter/mosaic-painter.js": "027a6599d22a38d7358d2d711cf80798df15ae7aea29101521815da2de73a271",
+        "mosaic-painter/mosaic-painter.css": "5f490782c87a5541cd69c26f62c3b023c5cbe8da275480338f23ecc52d0a21db"
+      }
+    },
+    {
+      "slug": "paper-fold",
+      "baseName": "restart-paper-fold",
+      "description": "Preview a symmetric paper motif generated from adjustable fold count and opening angle.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "fold",
+          "element": "svg",
+          "viewbox": "0 0 240 240",
+          "aria-label": "Folded paper motif"
+        },
+        {
+          "id": "folds",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "3",
+          "max": "12"
+        },
+        {
+          "id": "angle",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "12",
+          "max": "55"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-fold/paper-fold.js": "83f343ecdd2965c85308308917d9a6081adee5cc10c13ffa537f6b1b1b87d0c3",
+        "paper-fold/paper-fold.css": "fd02c0bcddb0e015255ae86eb94877cc2d742fdb64d2216f5b0bad819c6b7aaa"
+      }
+    },
+    {
+      "slug": "picnic-layout",
+      "baseName": "restart-picnic-layout",
+      "description": "Place removable placemats in a 3 by 3 picnic layout, with a live capacity count.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "mat",
+          "element": "div"
+        },
+        {
+          "id": "pattern",
+          "element": "select",
+          "options": [
+            {
+              "value": "Flowers"
+            },
+            {
+              "value": "Stars"
+            },
+            {
+              "value": "Hearts"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "picnic-layout/picnic-layout.js": "edd66a827fde15348f94484f578c86e02dde351e7e93eb457ed6a1ff6303d767",
+        "picnic-layout/picnic-layout.css": "6bc2b64c32a19d9020f5eb79607bc9544828a617e97422f5303f9004ddc8200c"
+      }
+    },
+    {
+      "slug": "quilt-turn",
+      "baseName": "restart-quilt-turn",
+      "description": "Rotate six decorative quilt tiles one quarter turn at a time; compare their orientations with target.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "quilt",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "quilt-turn/quilt-turn.js": "763472a176bb8c0014421b9c208caba4abbf164d9d9cff1a0542a9a0336736a4",
+        "quilt-turn/quilt-turn.css": "2f9ddf16e1d166fe6c567f5ceeab16349aaa2f72bf757f3e23862920650689ea"
+      }
+    },
+    {
+      "slug": "ribbon-wheel",
+      "baseName": "restart-ribbon-wheel",
+      "description": "Adjust three ribbon proportions to create a live circular palette, normalized to 100 percent.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "wheel",
+          "element": "div"
+        },
+        {
+          "id": "ratios",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "10"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "10"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "1",
+          "max": "10"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ribbon-wheel/ribbon-wheel.js": "e7ef7b3fdfb3115b4599f06870d646cde04213aca5a04ff34f1400a0333934d5",
+        "ribbon-wheel/ribbon-wheel.css": "ad75eb072681fbdf81eeb025984319ff4683853c03f8dedc302a6893dcdf7ef0"
+      }
+    },
+    {
+      "slug": "rosette-studio",
+      "baseName": "restart-rosette-studio",
+      "description": "Construct a decorative rosette with adjustable petal count, size and alternating colors.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "rosette",
+          "element": "svg",
+          "viewbox": "0 0 240 240",
+          "aria-label": "Decorative rosette"
+        },
+        {
+          "id": "petals",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "4",
+          "max": "16"
+        },
+        {
+          "id": "size",
+          "element": "input",
+          "type": "range",
+          "value": "47",
+          "min": "20",
+          "max": "65"
+        },
+        {
+          "id": "alt",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "rosette-studio/rosette-studio.js": "e6d1f8623c89266ac522a8bd9dba5c57bd104c7ba2ec61cfadf9585206e18e7a",
+        "rosette-studio/rosette-studio.css": "a71eeb73cd535e227d9c57af997250d73065b6d4f601961588aa998dc555ced3"
+      }
+    },
+    {
+      "slug": "scrapbook-order",
+      "baseName": "restart-scrapbook-order",
+      "description": "Reorder fictional scrapbook pages using move-up and move-down controls; undo the last change.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pages",
+          "element": "div"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "scrapbook-order/scrapbook-order.js": "ace9c7ea658af9855c2b88f68b24a1028fd4ae7d8a6baa5484f78b00e9abcd51",
+        "scrapbook-order/scrapbook-order.css": "b51c7311f2548fd43d2800f66e4d417b1993c95bbed089fbd9f36a6d41c37b04"
+      }
+    },
+    {
+      "slug": "seat-plan",
+      "baseName": "restart-seat-plan",
+      "description": "Assign four fictional guests to unique numbered craft tables and release a seat.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "seats",
+          "element": "div"
+        },
+        {
+          "id": "guest",
+          "element": "select",
+          "options": [
+            {
+              "value": "Guest A"
+            },
+            {
+              "value": "Guest B"
+            },
+            {
+              "value": "Guest C"
+            },
+            {
+              "value": "Guest D"
+            }
+          ],
+          "optionDomainNote": "Consumer-owned distinct fictional guest labels, examples are neutral only."
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "seat-plan/seat-plan.js": "fad8d9802da28c782dfbafca210d4bba8a2b1198932cbe09ae76148e4752e35c",
+        "seat-plan/seat-plan.css": "4ee6ae3661dd73de1cb3611a45c334527afa12c759d63f53fd32e8f6d73d5a73"
+      }
+    },
+    {
+      "slug": "star-mobile",
+      "baseName": "restart-star-mobile",
+      "description": "Adjust decorative star positions and rotation using a live SVG mobile.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stars",
+          "element": "g"
+        },
+        {
+          "id": "spacing",
+          "element": "input",
+          "type": "range",
+          "value": "55",
+          "min": "25",
+          "max": "80"
+        },
+        {
+          "id": "drop",
+          "element": "input",
+          "type": "range",
+          "value": "90",
+          "min": "30",
+          "max": "150"
+        },
+        {
+          "id": "rot",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "180"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "star-mobile/star-mobile.js": "4136e20d2a5ca70c00f255307b9cd5e21e9bdc18a03d0de1d6b85012412ce5cc",
+        "star-mobile/star-mobile.css": "ecce995071140bf2ef7acd8a43a527c823af587d6f4d3736ce6549479a9c3225"
+      }
+    },
+    {
+      "slug": "supply-split",
+      "baseName": "restart-supply-split",
+      "description": "Divide a fictional craft-supply total evenly among teams and display leftovers.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "share",
+          "element": "div"
+        },
+        {
+          "id": "left",
+          "element": "p"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "number",
+          "value": "17",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "teams",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "2",
+          "max": "6"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "supply-split/supply-split.js": "1ecc7348f5b803f1702985ec333d8150b3661b12608a08105c986c7936597cd7",
+        "supply-split/supply-split.css": "fd02c0bcddb0e015255ae86eb94877cc2d742fdb64d2216f5b0bad819c6b7aaa"
+      }
+    },
+    {
+      "slug": "symbol-match",
+      "baseName": "restart-symbol-match",
+      "description": "Reveal two cards to match four decorative symbol pairs; unmatched cards can be hidden again.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "match",
+          "element": "div"
+        },
+        {
+          "id": "hide",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "symbol-match/symbol-match.js": "53c3903e5a3ecc7d0f7eb228cab5b0bff7d6bb1dc02542d8cce1be31bf3e3bd8",
+        "symbol-match/symbol-match.css": "d522654fb1e5ea33f8f96a135c6f8489b7650d5d268c85c5bd17744ef5b0544d"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Friend Card sample recipient/sender and Seat Plan sample guest options are neutral local fictional labels. All models are craft/toy/geometry arithmetic or local fictional event/seat scheduling, not real reservations or communications. Original JS/CSS stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
