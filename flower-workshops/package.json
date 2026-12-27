@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/restart-flower-workshops",
   "version": "0.1.0",
+  "private": true,
   "description": "Schedule fictional workshops into three spaces; reject overlapping reservations in the same room.",
   "license": "MIT",
   "files": [
