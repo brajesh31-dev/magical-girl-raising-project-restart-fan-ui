@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "component": "ribbon-wheel",
+  "scenario": "Source-specific Ribbon Wheel native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#ratios p:nth-child(1)",
+      "expected": "Raspberry: 30.0%"
+    },
+    {
+      "kind": "text",
+      "selector": "#ratios p:nth-child(2)",
+      "expected": "Lavender: 30.0%"
+    },
+    {
+      "kind": "text",
+      "selector": "#ratios p:nth-child(3)",
+      "expected": "Mint: 40.0%"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratios p:nth-child(1)",
+          "expected": "Raspberry: 46.2%"
+        },
+        {
+          "kind": "text",
+          "selector": "#ratios p:nth-child(2)",
+          "expected": "Lavender: 23.1%"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratios p:nth-child(1)",
+          "expected": "Raspberry: 37.5%"
+        },
+        {
+          "kind": "text",
+          "selector": "#ratios p:nth-child(3)",
+          "expected": "Mint: 25.0%"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#c",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratios p:nth-child(1)",
+          "expected": "Raspberry: 33.3%"
+        },
+        {
+          "kind": "text",
+          "selector": "#ratios p:nth-child(3)",
+          "expected": "Mint: 33.3%"
+        }
+      ]
+    }
+  ]
+}
