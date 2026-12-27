@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/restart-lantern-string",
   "version": "0.1.0",
+  "private": true,
   "description": "Arrange a string of colored lanterns with adjustable glow and a live patterned preview.",
   "license": "MIT",
   "files": [
