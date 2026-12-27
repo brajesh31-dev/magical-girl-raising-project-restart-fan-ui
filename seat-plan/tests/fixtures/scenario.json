@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "component": "seat-plan",
+  "scenario": "Source-specific Seat Plan native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/4 SEATED"
+    },
+    {
+      "kind": "count",
+      "selector": "#seats button",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#seats button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 SEATED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#seats button:first-child",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#seats button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 SEATED"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Guest already seated"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#seats button:nth-child(2)",
+          "name": "aria-pressed",
+          "expected": "false"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#seats button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 SEATED"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Updated seating"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#seats button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 SEATED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#seats button:nth-child(2)",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    }
+  ]
+}
