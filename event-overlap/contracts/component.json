@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "component": "event-overlap",
+  "baselineCommit": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "source": {
+    "entry": "index.html",
+    "script": "event-overlap.js",
+    "style": "event-overlap.css",
+    "art": "assets/event-overlap.webp",
+    "sha256": {
+      "index.html": "4120ed8e23a3e2ae383c9396899341f7d6532f848e910f9ccdc98e54f921dca1",
+      "event-overlap.js": "8fc4b03b47f608ff3f76ca35b825a20dcf25eb262a9e1bd75fa8e3a02cae1900",
+      "event-overlap.css": "f1f8531204b57e799790dfa6b369621fb65fcaecfbc9c429ae9863bc0f139ded",
+      "assets/event-overlap.webp": "6e504dc6db0f6e1980204970f686140bac4e54ded67433f25307f28d4d33b90d"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/restart-event-overlap",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#a",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "a",
+        "type": "range",
+        "min": "0",
+        "max": "120"
+      }
+    },
+    {
+      "selector": "#ad",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "ad",
+        "type": "range",
+        "min": "15",
+        "max": "60"
+      }
+    },
+    {
+      "selector": "#b",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "b",
+        "type": "range",
+        "min": "0",
+        "max": "120"
+      }
+    },
+    {
+      "selector": "#bd",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "bd",
+        "type": "range",
+        "min": "15",
+        "max": "60"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#timeline",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "timeline"
+      }
+    },
+    {
+      "selector": "#overlap",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "overlap",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four sliders model same fixed 180-minute track. Overlap max(0,min(endA,endB)-max(startA,startB)); touching endpoints zero. Track inline percentage offset/width, no real event booking, timeline calendar, notifications or actual scheduling."
+}
