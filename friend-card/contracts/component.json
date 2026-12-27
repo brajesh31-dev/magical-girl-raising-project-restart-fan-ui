@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "component": "friend-card",
+  "baselineCommit": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "source": {
+    "entry": "index.html",
+    "script": "friend-card.js",
+    "style": "friend-card.css",
+    "art": "assets/friend-card.webp",
+    "sha256": {
+      "index.html": "4faa254b95332a73f57ab725ba8e294e5004818eeec3739892887e9f8e29c259",
+      "friend-card.js": "8cf3084364faf552829ed57a1d9005aa3554a816652eb1fa9bdbe5512ef9c63a",
+      "friend-card.css": "9179e71ef8b8adfda2ee4d6d08b404d0dc5a19e5da80b600f90fc2c88c617e0c",
+      "assets/friend-card.webp": "2c6c88153c13240b64e5360289a63b0f54d56759f526ce533e84dfec8bd4f0af"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/restart-friend-card",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#recipient",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "recipient",
+        "maxlength": "45"
+      }
+    },
+    {
+      "selector": "#body",
+      "domType": "HTMLTextAreaElement",
+      "markupAttributes": {
+        "id": "body",
+        "maxlength": "250"
+      }
+    },
+    {
+      "selector": "#sender",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "sender",
+        "maxlength": "45"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#to",
+      "domType": "HTMLHeadingElement",
+      "markupAttributes": {
+        "id": "to"
+      }
+    },
+    {
+      "selector": "#message",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "message"
+      }
+    },
+    {
+      "selector": "#from",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "from"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Recipient/body/sender inputs mirrored literal into local Dear/With friendship strings and body, no validation on blank fields. Explicit Download card handler writes current composed text to friend-card.txt; not a real message, delivery or communication. Existing HTML has fictional names, generic JS reads values, no HTML in strict candidate. New fixture uses neutral sample names only; no download performed."
+}
