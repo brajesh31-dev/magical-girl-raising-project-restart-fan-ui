@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "component": "quilt-turn",
+  "scenario": "Source-specific Quilt Turn native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/6 ALIGNED"
+    },
+    {
+      "kind": "count",
+      "selector": "#quilt button",
+      "expected": 6
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#quilt button:nth-child(3)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 ALIGNED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#quilt button:nth-child(3)",
+          "name": "aria-label",
+          "expected": "Quilt tile 3 rotated 0 degrees"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#quilt button:nth-child(3)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/6 ALIGNED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#quilt button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/6 ALIGNED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#quilt button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 ALIGNED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/6 ALIGNED"
+        }
+      ]
+    }
+  ]
+}
