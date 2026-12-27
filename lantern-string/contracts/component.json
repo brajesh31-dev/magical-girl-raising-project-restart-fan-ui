@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "component": "lantern-string",
+  "baselineCommit": "2f088ff0349a2786d9f82c081b365444bd11d87a",
+  "source": {
+    "entry": "index.html",
+    "script": "lantern-string.js",
+    "style": "lantern-string.css",
+    "art": "assets/lantern-string.webp",
+    "sha256": {
+      "index.html": "924607ab1cb1a95c4f9b5ed25e9c28e8c919465f1b05cee602e8b5b32b48c47b",
+      "lantern-string.js": "f4fa832238c7bac13a53ef71d5c18fe122a87c06888d67984b2526ab6cfa5c05",
+      "lantern-string.css": "34fae2817ea5384af58fb7106a5c19aa7775b458cb25cf75a4934f3de7cecfd9",
+      "assets/lantern-string.webp": "bd65987d199f96009b66ba60cbcd800c75701283502b5dde1c50f24aff76481f"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/restart-lantern-string",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#number",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "number",
+        "type": "range",
+        "min": "3",
+        "max": "9"
+      }
+    },
+    {
+      "selector": "#glow",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "glow",
+        "type": "range",
+        "min": "0",
+        "max": "25"
+      }
+    },
+    {
+      "selector": "#scheme",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "scheme"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#lanterns",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "lanterns"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Count3–9, glow0–25 and selected pattern rebuild decorative spans with CSS background and shadow. Glow zero valid; count unaffected by color/brightness. No real electrical lighting, physical construction or audio. No export."
+}
